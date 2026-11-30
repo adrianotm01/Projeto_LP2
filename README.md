@@ -157,7 +157,7 @@ http://localhost:8080
 Abra outro terminal e acesse a pasta do frontend:
 
 ```bash
-cd frontend
+cd front-agrosoil-master
 ```
 
 Instale as dependências:
@@ -190,12 +190,6 @@ Fluxo básico:
 2. Realizar login.
 3. Receber o token JWT.
 4. Utilizar o token em requisições protegidas.
-
-Exemplo:
-
-```http
-Authorization: Bearer <token>
-```
 
 Perfis disponíveis:
 
