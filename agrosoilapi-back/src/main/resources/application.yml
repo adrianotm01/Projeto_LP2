@@ -1,0 +1,27 @@
+logging.level:
+    org.springframework.security: DEBUG
+
+spring:
+  application:
+    name: agrosoilapi
+  datasource:
+    url: jdbc:postgresql://${DATABASE_HOST}:${DATABASE_PORT}/${DATABASE_NAME}?serverTimezone=UTC
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    show-sql: true
+    hibernate:
+     ddl-auto: none
+
+  mail:
+    host: ${MAIL_HOST:a}
+    port: ${MAIL_PORT:1}
+    username: ${MAIL_USERNAME:a}
+    password: ${MAIL_PASSWORD:vb}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true

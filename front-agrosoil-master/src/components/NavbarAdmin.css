@@ -1,0 +1,148 @@
+/* ===== Base ===== */
+body {
+  background-color: #fffaf6;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  
+}
+
+/* ===== Navbar ===== */
+.custom-header {
+  background-color: #e3c1ab;
+  height: 80px;
+  display: flex;
+  align-items: center;
+}
+
+/* ===== Logo ===== */
+.logo-section {
+  cursor: pointer;
+}
+
+.logo-img {
+  width: 48px;
+  height: 48px;
+}
+
+.logo-text {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #222;
+  margin: 0;
+}
+
+/* ===== Botões de navegação ===== */
+.nav-btn {
+  background-color: transparent;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px; 
+  font-weight: 500;
+  color: #222;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+
+.nav-btn:hover {
+  background-color: rgba(0, 0, 0, 0.08);
+}
+
+/* Botão ativo (rota atual) */
+.nav-btn.active {
+  background-color: #f3dfd3;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  font-weight: 600;
+}
+
+/* ===== Ícone de perfil ===== */
+.profile-icon {
+  background-color: transparent;
+  border: none;
+  color: #000;
+  font-size: 26px;
+  transition: 0.3s;
+}
+
+.profile-icon:hover {
+  color: #4e3b31;
+}
+
+/* ===== Dropdown ===== */
+.profile-dropdown {
+  background-color: #f3dfd3 !important;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  padding: 5px 0;
+}
+
+.profile-dropdown .dropdown-item {
+  color: #333;
+  font-weight: 500;
+  padding: 10px 18px;
+  transition: 0.2s;
+}
+
+.profile-dropdown .dropdown-item:hover {
+  background-color: #e3c1ab;
+  color: #000;
+}
+
+/* ===== Botões ===== */
+.nav-btn {
+  background-color: transparent;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: 500;
+  color: #222;
+}
+
+.nav-btn.active {
+  background-color: #f3dfd3;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+/* ===== Hamburger ===== */
+.hamburger-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* ===== Menu ===== */
+.nav-menu {
+  display: flex;
+  gap: 12px;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 768px) {
+  .hamburger-btn {
+    display: block;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 80px;
+    right: 20px;
+    background-color: #f3dfd3;
+    flex-direction: column;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    display: none;
+    z-index: 1000;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-btn {
+    width: 100%;
+    text-align: left;
+  }
+}
