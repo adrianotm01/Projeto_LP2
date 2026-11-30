@@ -93,8 +93,8 @@ Antes de executar o projeto, instale:
 ### 1. Clonar o repositório
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
-cd AgroSoil
+git clone https://github.com/adrianotm01/Projeto_LP2.git
+cd Projeto_LP2
 ```
 
 ---
