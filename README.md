@@ -10,9 +10,9 @@ O sistema permite o gerenciamento de usuários, coletas e amostras, com autentic
 
 | Campo | Informação |
 |--------|------------|
-| **Nome:** | Adriano Macedo dos Santos Junior |
-| **Matrícula:** | 20210091688 |
-| **Link do Repositório:** | x |
+| **Nome** | Adriano Macedo dos Santos Junior |
+| **Matrícula** | 20210091688 |
+| **Link do Repositório** | https://github.com/adrianotm01/Projeto_LP2 |
 
 ---
 
@@ -44,28 +44,6 @@ Interface web responsável pela interação dos usuários com o sistema.
 - Listagem de usuários, coletas e amostras
 - Recuperação de senha
 - Exportação de relatórios
-
----
-
-## 🏛️ Arquitetura
-
-```text
-┌─────────────┐
-│  Front-end  │
-│ React + Vite│
-└──────┬──────┘
-       │ HTTP/JSON
-       ▼
-┌─────────────┐
-│   API REST  │
-│ Spring Boot │
-└──────┬──────┘
-       │
-       ▼
-┌─────────────┐
-│ PostgreSQL  │
-└─────────────┘
-```
 
 ---
 
