@@ -129,7 +129,7 @@ MAIL_PASSWORD=sua_senha_de_app
 Entre na pasta do backend:
 
 ```bash
-cd backend
+cd agrosoilapi-back
 ```
 
 Linux/macOS:
